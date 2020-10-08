@@ -3,8 +3,9 @@
 | Tarefa  | Responsáveis  | Status |
 |---|---|---|
 |  Começar a issue [#9](https://github.com/GCES-Pydemic/pydemic-ui/issues/9) |  Renan e William | Feito  |
-|   |   |   |
-|   |   |   |
+|  Terminar Issue [#19] (https://github.com/GCES-Pydemic/pydemic-ui/issues/19) | Samuel e Guilherme | Feito |
+|  Criar ambiente de desenvolvimento dockerizado | Samuel | Feito |
+|  Criar CI com linting e testes | Samuel | Feito |
 
 # Review da Sprint 1
 
