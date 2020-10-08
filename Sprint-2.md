@@ -1,4 +1,4 @@
-# Planejamento da Sprint 1
+# Planejamento da Sprint 2
 
 | Tarefa  | Responsáveis  | Status |
 |---|---|---|
