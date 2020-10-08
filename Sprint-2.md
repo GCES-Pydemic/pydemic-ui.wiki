@@ -1,1 +1,11 @@
-Sprint 2
+# Planejamento da Sprint 1
+
+| Tarefa  | Responsáveis  | Status |
+|---|---|---|
+|  Refatorar aplicações e adaptar para classes |  Renan e William | Em progresso |
+|  Atualizar README | Samuel e William  | Em progresso  |
+|   |   |   |
+
+# Review da Sprint 2
+
+...
