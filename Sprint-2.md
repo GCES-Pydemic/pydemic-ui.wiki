@@ -9,16 +9,16 @@
 # Review da Sprint 2
 
 O que foi feito
-- Refatoração de todas as telas, exceto forecast e playground;
-- Atualização do README;
-- Estudo de testes de componentes Streamlit;
-- Pesquisa sobre como renderizar as páginas em HTML;
+- Refatoração de todas as telas, exceto forecast e playground
+- Atualização do README
+- Estudo de testes de componentes Streamlit
+- Pesquisa sobre como renderizar as páginas em HTML
 - Pesquisa sobre como depreciar o módulo pydemic_ui.models
 
 Dificuldades encontradas
-- Telas forecast e playground não funcionam corretamente;
+- Telas forecast e playground não funcionam corretamente
 - Alguns bugs encontrados mas ainda não foram corrigidos
 
 Pontos positivos
-- O ambiente está mais fácil de ser executado;
+- O ambiente está mais fácil de ser executado
 - Progresso significativo na documentação
