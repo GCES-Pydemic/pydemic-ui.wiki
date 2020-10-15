@@ -2,10 +2,15 @@
 
 | Tarefa  | Responsáveis  | Status |
 |---|---|---|
-|  Refatorar aplicações e adaptar para classes [#9](https://github.com/GCES-Pydemic/pydemic-ui/issues/9) |  Renan e William | Em progresso |
-|  Atualizar README [#22](https://github.com/GCES-Pydemic/pydemic-ui/issues/22)| Samuel e William  | Em progresso  |
-|  Estudar testes de componentes Streamlit |  Todos  | Em progresso  |
+|  Refatorar aplicações e adaptar para classes [#9](https://github.com/GCES-Pydemic/pydemic-ui/issues/9) |  Renan e William | Feito |
+|  Atualizar README [#22](https://github.com/GCES-Pydemic/pydemic-ui/issues/22)| Samuel e William  | Feito  |
+|  Estudar testes de componentes Streamlit |  Todos  | Feito  |
 
 # Review da Sprint 2
 
-...
+O que foi feito
+- Refatoração de todas as telas, exceto forecast e playground;
+- Atualização do README;
+- Estudo de testes de componentes Streamlit;
+- Pesquisa sobre como renderizar as páginas em HTML;
+- Pesquisa sobre como depreciar o módulo pydemic_ui.models
