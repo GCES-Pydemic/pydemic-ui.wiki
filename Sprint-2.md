@@ -14,3 +14,11 @@ O que foi feito
 - Estudo de testes de componentes Streamlit;
 - Pesquisa sobre como renderizar as páginas em HTML;
 - Pesquisa sobre como depreciar o módulo pydemic_ui.models
+
+Dificuldades encontradas
+- Telas forecast e playground não funcionam corretamente;
+- Alguns bugs encontrados mas ainda não foram corrigidos
+
+Pontos positivos
+- O ambiente está mais fácil de ser executado;
+- Progresso significativo na documentação
