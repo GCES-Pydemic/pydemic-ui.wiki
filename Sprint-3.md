@@ -3,6 +3,7 @@
 | Tarefa  | Responsáveis  | Status |
 |---|---|---|
 | Implementar Testes Para As Interfaces Principais Com Mocks De Interação |||
+| Usar mecanismos mock para crar um renderizador HTML |||
 
 # Review da Sprint 3
 
