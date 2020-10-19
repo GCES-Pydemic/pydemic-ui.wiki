@@ -2,7 +2,7 @@
 
 | Tarefa  | Responsáveis  | Status |
 |---|---|---|
-||||
+| Implementar Testes Para As Interfaces Principais Com Mocks De Interação |||
 
 # Review da Sprint 3
 
