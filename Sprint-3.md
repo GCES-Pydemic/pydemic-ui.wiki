@@ -23,4 +23,4 @@ Dificuldades encontradas
 
 Pontos positivos
 - Começamos a trabalhar em algumas das prioridades do Pydemic UI (agendador, cache e renderizador HTML)
-- Melhor comunicação com o Fabio
+- Melhor comunicação com o professor
