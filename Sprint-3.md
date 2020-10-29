@@ -19,7 +19,7 @@ O que foi feito
 - Primeira versão do renderizador HTML
 
 Dificuldades encontradas
-- Retirada da matéria por mais um membro
+- Retirada da matéria por mais um membro (agora só restam 4 no projeto)
 
 Pontos positivos
 - Começamos a trabalhar em algumas das prioridades do Pydemic UI (agendador, cache e renderizador HTML)
