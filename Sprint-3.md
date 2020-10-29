@@ -19,7 +19,7 @@ O que foi feito
 - Primeira versão do renderizador HTML
 
 Dificuldades encontradas
-- Nenhuma
+- A equipe perdeu mais um integrante
 
 Pontos positivos
 - Começamos a trabalhar em algumas das prioridades do Pydemic UI (agendador, cache e renderizador HTML)
