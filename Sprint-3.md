@@ -12,10 +12,14 @@
 # Review da Sprint 3
 
 O que foi feito
-...
+- Corrigido bug no footnote
+- Corrigido comando errado no README
+- Primeira versão do scheduler
+- Primeira versão do cache
+- Primeira versão do renderizador HTML
 
 Dificuldades encontradas
-...
+- Nenhuma
 
 Pontos positivos
-...
+- Começamos a trabalhar em algumas das prioridades do Pydemic UI (agendador, cache e renderizador HTML)
