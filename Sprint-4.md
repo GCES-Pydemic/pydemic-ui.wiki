@@ -2,8 +2,8 @@
 
 | Tarefa  | Responsáveis  | Status |
 |---|---|---|
-| Continuar implementação do agendador de tarefas | Renan | Em andamento |
-| Continuar implementação do cache | Samuel | Em andamento |
+| Continuar implementação do agendador de tarefas | Renan | Feito |
+| Continuar implementação do cache | Samuel | Feito |
 | Continuar implementação do renderizador HTML [#11](https://github.com/GCES-Pydemic/pydemic-ui/issues/11) | Guilherme e William | Em andamento |
 | Implementar aviso de reload | Renan | Feito |
 | Implementar cobertura de código | Samuel | Feito |
