@@ -4,6 +4,8 @@
 |---|---|---|
 | Aplicar SOLID e Clean Code em scheduler | Renan | Feito |
 | Aplicar SOLID e Clean Code em api_explorer_class | Renan | Feito |
+| Aplicar SOLID e Clean Code em calc_class | Guilherme | Feito |
+| Aplicar SOLID e Clean Code em cache | Guilherme | Feito |
 
 # Review da Sprint 4
 
