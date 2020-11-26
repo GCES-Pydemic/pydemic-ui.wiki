@@ -1,4 +1,4 @@
-# Planejamento da Sprint 4
+# Planejamento da Sprint 5
 
 | Tarefa  | Responsáveis  | Status |
 |---|---|---|
@@ -10,7 +10,7 @@
 | Aplicar SOLID e Clean Code em scenarios2_class | William | Feito |
 | Continuar implementação do renderizador HTML | Guilherme e William | Feito |
 
-# Review da Sprint 4
+# Review da Sprint 5
 
 O que foi feito
 - Aplicamos conceitos e princípios SOLID e Clean code em 6 arquivos.
