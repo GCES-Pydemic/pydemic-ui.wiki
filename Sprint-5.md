@@ -15,6 +15,7 @@
 O que foi feito
 - Aplicamos conceitos e princípios SOLID e Clean code em 6 arquivos.
 - Renderizador HTML concluído.
+- O PDF já está sendo gerado a partir do HTML.
 
 Dificuldades encontradas
 - Mais um membro abandonou o projeto, Samuel (agora restam 3 membros)
