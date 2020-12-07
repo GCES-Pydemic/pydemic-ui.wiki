@@ -19,6 +19,7 @@ O que foi feito
 
 Dificuldades encontradas
 - Mais um membro abandonou o projeto, Samuel (agora restam 3 membros)
+- Bugs difíceis de corrigir.
 
 Pontos positivos
 - A manutenibilidade do código nos arquivos refatorados melhorou consideravelmente.
